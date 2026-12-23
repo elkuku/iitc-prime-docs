@@ -5,6 +5,8 @@ export default defineConfig({
   title: 'IITC Prime Docs',
   description: 'User and developer guide for IITC Prime, the IITC app for Android and iOS',
   lang: 'en',
+  // GitHub Pages serves the site below the repository name
+  base: '/iitc-prime-docs/',
   cleanUrls: true,
   themeConfig: {
     nav: [

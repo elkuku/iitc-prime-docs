@@ -2,6 +2,8 @@
 
 User and developer guide for [IITC Prime](https://github.com/IITC-CE/IITC-Prime), built with VitePress.
 
+**Read it online: <https://elkuku.github.io/iitc-prime-docs/>**
+
 ```bash
 npm install
 npm run dev      # local preview
@@ -11,3 +13,4 @@ npm run generate:plugins    # refreshes the plugin catalogue from the IITC relea
 ```
 
 Pages are in `docs/user` and `docs/develop`. Add finished pages to the sidebar in `docs/.vitepress/config.mjs`.
+Every push to `master` updates the website.

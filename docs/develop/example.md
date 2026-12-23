@@ -5,7 +5,7 @@ a screen of its own, sharing and saving.
 
 ![The screen of the example plugin with the buttons Share and Save file and four portals](/images/example-pane.webp){width=270}
 
-**Try it:** copy the link to <a href="/examples/recent-portals.user.js" target="_blank">recent-portals.user.js</a> and
+**Try it:** copy the link to [recent-portals.user.js](https://elkuku.github.io/iitc-prime-docs/examples/recent-portals.user.js) and
 [add it as a plugin](/user/plugins#add-a-plugin). Demo mode is enough to test it.
 
 ## The parts
